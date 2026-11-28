@@ -1,6 +1,6 @@
 # Manent Funds Core
 
-Version: **0.1.0-rc.1** · Private pre-publication candidate.
+Version: **0.1.0-rc.1** · Reference and verification release.
 
 Verifiable Bitcoin gift locking, claims, refunds, and independent recovery.
 
@@ -10,7 +10,7 @@ Maintained by **Satsworld Digital Limited**, the company listed as the seller of
 
 ## Status
 
-This is the community documentation prepared for the **r6 publication candidate**. Publication is pending approval. The code is a narrowly scoped reference and verification package, not the full Manent application, a production recovery release, or a reproducible build of an App Store / Google Play binary.
+Based on the reviewed **r6 core**, this repository contains a narrowly scoped reference and verification package, not the full Manent application, a production recovery release, or a reproducible build of an App Store / Google Play binary.
 
 The companion graphical recovery tool **v3 remains an isolated test build**. Do not import real backups, passwords, seed phrases, or private keys into that demonstration. Actual wallet-extension and hardware-wallet compatibility is not yet accepted for production use.
 
@@ -69,7 +69,7 @@ BITCOIND=/path/to/bitcoin-28.1/bin/bitcoind npm run experiment
 
 The experiment creates a fresh temporary `regtest` node, disables peer connections, permits only loopback requests, and creates test coins. It does not use an existing wallet. Never fund synthetic test keys with real bitcoin.
 
-The detailed mechanisms and backup requirements are in `docs/PROTOCOL.md`, `docs/SEALING.md`, and [English recovery guide](docs/RECOVERY.en.md) ([中文](docs/RECOVERY.md)) in the core package. Native reference probes are in `tests/native-probe.py`; JVM and macOS results are not Android/iOS device acceptance.
+The detailed mechanisms and backup requirements are in [Protocol](docs/PROTOCOL.md), [Sealing](docs/SEALING.md), and [English recovery guide](docs/RECOVERY.en.md) ([中文](docs/RECOVERY.md)) in the core package. Native reference probes are in `tests/native-probe.py`; JVM and macOS results are not Android/iOS device acceptance.
 
 ## Evidence and limitations
 
@@ -86,6 +86,6 @@ Report security concerns privately to **support@satsworld.io** with affected ver
 
 ## License
 
-Project-owned code within this package is prepared for release under the **Mozilla Public License 2.0**. See [LICENSE](LICENSE) and [COPYRIGHT.md](COPYRIGHT.md). This does not grant rights to the unpublished commercial application or to Manent/Satsworld trademarks. Third-party notices and license texts remain applicable.
+Project-owned code within this package is licensed under the **Mozilla Public License 2.0**. See [LICENSE](LICENSE) and [COPYRIGHT.md](COPYRIGHT.md). This does not grant rights to the unpublished commercial application or to Manent/Satsworld trademarks. Third-party notices and license texts remain applicable.
 
 `private: true` may remain in `package.json` to prevent accidental npm publication; it does not make a publicly distributed MPL repository proprietary.

@@ -8,4 +8,4 @@ This notice covers only the project-owned materials actually distributed in this
 
 The MPL does not grant trademark rights beyond its notice requirements. No additional restriction on the rights granted by the MPL is intended by this scope statement.
 
-This release candidate has not been published. The owner has approved MPL-2.0 and the copyright entity shown above. This metadata is not a separate audit of employment or contractor ownership assignments.
+The owner has approved MPL-2.0 and the copyright entity shown above, and states that the project-owned code was developed personally with AI assistance, without employee or contractor contributions. This notice is not an independent legal ownership opinion or a copyright assignment instrument. Third-party materials remain separately attributed.

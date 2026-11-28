@@ -687,5 +687,12 @@
     "base_git_commit": "ad90313a262b66ae637805631f52848ecbafb5ee",
     "changes": "Version metadata, publication status, bilingual README links and full English recovery guide; no executable logic changes",
     "public_release": false
+  },
+  "community_documentation_revision": {
+    "version": "0.1.0-rc.1",
+    "base_commit": "1e56849138b5be65af19bf49dd9e6ca646c5d530",
+    "changes": "Community README, copyright provenance statement and dependency license verification; no executable changes",
+    "publication": "Private; public release not authorized",
+    "historical_hashes": "Earlier entries preserve earlier candidate hashes; FILE-SHA256.json is authoritative for this package"
   }
 }

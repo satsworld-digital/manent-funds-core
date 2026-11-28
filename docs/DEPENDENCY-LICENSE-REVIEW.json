@@ -1,0 +1,14 @@
+{
+  "locked_dependency_records": 46,
+  "notice_coverage": 46,
+  "installed_versions_matched": 46,
+  "license_texts_match_local_upstream_files": true,
+  "license_expressions": [
+    "MIT",
+    "ISC",
+    "BSD-3-Clause",
+    "(Apache-2.0 OR MIT)"
+  ],
+  "limitations": "Local installed r6 packages compared; no fresh registry provenance verification or legal opinion. No employee/contractor contributions per owner statement.",
+  "public": false
+}
