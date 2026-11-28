@@ -10,5 +10,12 @@
   "sensitive_scan_findings": [],
   "files_scanned": 113,
   "tests": "No runtime tests repeated: license headers/docs/package metadata only. Historical r6 test evidence preserved.",
-  "publication": "Not published; no GitHub push, production, device or funds operations"
+  "publication": "Not published; no GitHub push, production, device or funds operations",
+  "rc1_review": {
+    "logic_unchanged": true,
+    "prior_evidence_preserved": true,
+    "new_tests_run": false,
+    "reason": "Documentation and version metadata only",
+    "status": "Private; pending owner approval and security mailbox readiness"
+  }
 }

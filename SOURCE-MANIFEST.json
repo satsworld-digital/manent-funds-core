@@ -670,16 +670,22 @@
       "changed": true
     },
     {
-      "path": "\u53d1\u5e03\u5408\u5165\u6838\u9a8c.txt",
+      "path": "发布合入核验.txt",
       "r6_sha256": null,
       "candidate_sha256": "ebc46f77b7de2df1ab04e939cdfe203a97ea1b3ef8ca4336cde5b0007301e20a",
       "changed": true
     },
     {
-      "path": "\u9a8c\u6536\u7ed3\u679c.txt",
+      "path": "验收结果.txt",
       "r6_sha256": "e156c9552f831e9fe286113144b574bac7180caaac3bc8374225b2f67b6c6bb3",
       "candidate_sha256": "979db86e15d8bdfda2075ab073c79a795caf47d0bf85e203954c2481f35b2900",
       "changed": true
     }
-  ]
+  ],
+  "publication_revision": {
+    "version": "0.1.0-rc.1",
+    "base_git_commit": "ad90313a262b66ae637805631f52848ecbafb5ee",
+    "changes": "Version metadata, publication status, bilingual README links and full English recovery guide; no executable logic changes",
+    "public_release": false
+  }
 }

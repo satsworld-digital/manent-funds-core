@@ -1,5 +1,7 @@
 # Manent Funds Core
 
+Version: **0.1.0-rc.1** · Private pre-publication candidate.
+
 Verifiable Bitcoin gift locking, claims, refunds, and independent recovery.
 
 [简体中文](README.zh-CN.md) · [License](LICENSE) · [Copyright and scope](COPYRIGHT.md)
@@ -67,7 +69,7 @@ BITCOIND=/path/to/bitcoin-28.1/bin/bitcoind npm run experiment
 
 The experiment creates a fresh temporary `regtest` node, disables peer connections, permits only loopback requests, and creates test coins. It does not use an existing wallet. Never fund synthetic test keys with real bitcoin.
 
-The detailed mechanisms and backup requirements are in `docs/PROTOCOL.md`, `docs/SEALING.md`, and `docs/RECOVERY.md` in the core package. Native reference probes are in `tests/native-probe.py`; JVM and macOS results are not Android/iOS device acceptance.
+The detailed mechanisms and backup requirements are in `docs/PROTOCOL.md`, `docs/SEALING.md`, and [English recovery guide](docs/RECOVERY.en.md) ([中文](docs/RECOVERY.md)) in the core package. Native reference probes are in `tests/native-probe.py`; JVM and macOS results are not Android/iOS device acceptance.
 
 ## Evidence and limitations
 
