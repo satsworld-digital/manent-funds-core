@@ -1,0 +1,26 @@
+// Copyright (c) 2026 Satsworld Digital Limited.
+// SPDX-License-Identifier: MPL-2.0
+//
+// This Source Code Form is subject to the terms of the Mozilla Public
+// License, v. 2.0. If a copy of the MPL was not distributed with this
+// file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'world.sats'
+version = '1.0.0'
+
+expoModule {
+  v2 true
+}
+
+android {
+  namespace "world.sats.pbkdf2"
+  defaultConfig {
+    versionCode 1
+    versionName "1.0.0"
+  }
+}

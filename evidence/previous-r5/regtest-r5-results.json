@@ -1,0 +1,105 @@
+{
+  "network": "fresh isolated regtest",
+  "core": "28.1",
+  "refundBlocks": 52560,
+  "tests": [
+    {
+      "test": "confirmed commit: unconfirmed reveal replaced, gift and inscription unchanged, opt-in RBF policy",
+      "passed": true,
+      "oldTxid": "c5ed728b7ffcb90b78673d04d973266c80cba2714fe4866047aea53390453bde",
+      "newTxid": "6e33aee369554be4846e9917686570691bc4dff39b48f4d371d213a5280629fc"
+    },
+    {
+      "test": "claim before H rejected by Core",
+      "passed": true,
+      "reason": "non-final"
+    },
+    {
+      "test": "legitimate key cannot bypass CLTV by lowering nLockTime",
+      "passed": true,
+      "reason": "mandatory-script-verify-flag-failed (Locktime requirement not satisfied)"
+    },
+    {
+      "test": "claim after H confirmed",
+      "passed": true,
+      "txid": "9c78dc94f0b0a668db4a9e6391a9336703b727d3ff404c1c169ee1378205c3d6"
+    },
+    {
+      "test": "refund before H+52560 rejected by Core",
+      "passed": true,
+      "reason": "non-final"
+    },
+    {
+      "test": "wrong card password rejected without broadcast",
+      "passed": true
+    },
+    {
+      "test": "independent CLI defaults to no broadcast",
+      "passed": true
+    },
+    {
+      "test": "Satsworld absent, password card claim confirmed",
+      "passed": true,
+      "txid": "4fb58e08a62b75f3ed5afb007f7b4ef2290d1615ee5fe3748474cafc79eaff18"
+    },
+    {
+      "test": "multi-input claim merges 100000 and 20000, leaves uneconomic standard 330-sat output unspent",
+      "passed": true
+    },
+    {
+      "test": "legacy no-rb card 52560 via reveal matches real chain",
+      "passed": true
+    },
+    {
+      "test": "legacy no-rb card 52560 via history matches real chain",
+      "passed": true
+    },
+    {
+      "test": "legacy no-rb card 262800 via reveal matches real chain",
+      "passed": true
+    },
+    {
+      "test": "legacy no-rb card 262800 via history matches real chain",
+      "passed": true
+    },
+    {
+      "test": "spent legacy output retains span identity via transaction history",
+      "passed": true
+    },
+    {
+      "test": "Satsworld absent, on-chain ciphertext and cached drand beacon recover password letter",
+      "passed": true
+    },
+    {
+      "test": "after H+R both claim and refund are independently valid before either confirms",
+      "passed": true
+    },
+    {
+      "test": "after H+R claim confirms first, refund then rejected",
+      "passed": true,
+      "reason": "missing-inputs"
+    },
+    {
+      "test": "independent refund confirmed after full 52560-block delay",
+      "passed": true,
+      "txid": "2ccbd3a12a03f35c61d79fcedf4b29f2cc62d34951e87cc483b559814bb0799c"
+    },
+    {
+      "test": "already claimed gift cannot refund",
+      "passed": true,
+      "reason": "missing-inputs"
+    },
+    {
+      "test": "already refunded gift cannot claim",
+      "passed": true,
+      "reason": "missing-inputs"
+    }
+  ],
+  "networkAccess": "loopback only during experiment",
+  "limitations": [
+    "regtest consensus proof, not mainnet broadcast or native App integration",
+    "letter test uses historical drand round 1, not proof of future drand availability"
+  ],
+  "finalHeight": 52682,
+  "peerCount": 0
+}

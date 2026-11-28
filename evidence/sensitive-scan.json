@@ -1,0 +1,5 @@
+{
+  "files_scanned": 107,
+  "findings": [],
+  "limitation": "Pattern scan plus allowlist review; synthetic public test inputs are intentionally included, never fund."
+}

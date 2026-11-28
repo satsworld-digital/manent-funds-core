@@ -1,0 +1,598 @@
+TAP version 13
+# Subtest: sha256 matches
+ok 1 - sha256 matches
+  ---
+  duration_ms: 26.270833
+  type: 'test'
+  ...
+# Subtest: polyfill seals, WebCrypto opens
+ok 2 - polyfill seals, WebCrypto opens
+  ---
+  duration_ms: 1033.451833
+  type: 'test'
+  ...
+# Subtest: WebCrypto seals, polyfill opens
+ok 3 - WebCrypto seals, polyfill opens
+  ---
+  duration_ms: 2264.931833
+  type: 'test'
+  ...
+# Subtest: a wrong key throws
+ok 4 - a wrong key throws
+  ---
+  duration_ms: 0.519375
+  type: 'test'
+  ...
+# Subtest: a native PBKDF2 is used, and a failing one falls back
+ok 5 - a native PBKDF2 is used, and a failing one falls back
+  ---
+  duration_ms: 918.902125
+  type: 'test'
+  ...
+# Subtest: native BIP39 preserves parameters, normalization and output
+ok 6 - native BIP39 preserves parameters, normalization and output
+  ---
+  duration_ms: 75.307458
+  type: 'test'
+  ...
+# Subtest: failed or malformed native result falls back without weakening derivation
+ok 7 - failed or malformed native result falls back without weakening derivation
+  ---
+  duration_ms: 32.138583
+  type: 'test'
+  ...
+# Subtest: invalid phrase shape rejected before native call
+ok 8 - invalid phrase shape rejected before native call
+  ---
+  duration_ms: 0.44125
+  type: 'test'
+  ...
+# Subtest: native seed preserves all BIP86 keys and addresses
+ok 9 - native seed preserves all BIP86 keys and addresses
+  ---
+  duration_ms: 86.694792
+  type: 'test'
+  ...
+# Subtest: candidate refuses secrets in command-line arguments
+ok 10 - candidate refuses secrets in command-line arguments
+  ---
+  duration_ms: 237.592834
+  type: 'test'
+  ...
+# Subtest: candidate requires explicitly framed private stdin request
+ok 11 - candidate requires explicitly framed private stdin request
+  ---
+  duration_ms: 131.975959
+  type: 'test'
+  ...
+# Subtest: a password resembling a flag cannot change the requested action
+ok 12 - a password resembling a flag cannot change the requested action
+  ---
+  duration_ms: 182.025917
+  type: 'test'
+  ...
+# Subtest: shared sweep policy refuses excessive or invalid fee rates before signing
+ok 13 - shared sweep policy refuses excessive or invalid fee rates before signing
+  ---
+  duration_ms: 0.854333
+  type: 'test'
+  ...
+# Subtest: claim and refund explicitly signal replaceability while preserving height lock
+ok 14 - claim and refund explicitly signal replaceability while preserving height lock
+  ---
+  duration_ms: 23.455167
+  type: 'test'
+  ...
+# Subtest: CLI refuses excessive fee rates with no signed output or broadcast
+ok 15 - CLI refuses excessive fee rates with no signed output or broadcast
+  ---
+  duration_ms: 198.156917
+  type: 'test'
+  ...
+# Subtest: CLI and shared core use identical fee planning and expose uneconomic input state
+ok 16 - CLI and shared core use identical fee planning and expose uneconomic input state
+  ---
+  duration_ms: 339.604708
+  type: 'test'
+  ...
+# Subtest: large fee share needs approval bound to exact transaction, not a generic flag
+ok 17 - large fee share needs approval bound to exact transaction, not a generic flag
+  ---
+  duration_ms: 742.946667
+  type: 'test'
+  ...
+# Subtest: photo recovery refuses existing file and permits a private alternate path
+ok 18 - photo recovery refuses existing file and permits a private alternate path
+  ---
+  duration_ms: 336.112417
+  type: 'test'
+  ...
+# Subtest: unknown legacy refund span never silently defaults to first candidate
+ok 19 - unknown legacy refund span never silently defaults to first candidate
+  ---
+  duration_ms: 160.985542
+  type: 'test'
+  ...
+# Subtest: legacy history must prove payment, and conflicting spans fail closed
+ok 20 - legacy history must prove payment, and conflicting spans fail closed
+  ---
+  duration_ms: 371.539292
+  type: 'test'
+  ...
+# Subtest: forged legacy transaction response and malformed UTXOs cannot produce signed transactions
+ok 21 - forged legacy transaction response and malformed UTXOs cannot produce signed transactions
+  ---
+  duration_ms: 163.759709
+  type: 'test'
+  ...
+# Subtest: mixed-case duplicate transaction output rejected
+ok 22 - mixed-case duplicate transaction output rejected
+  ---
+  duration_ms: 0.705375
+  type: 'test'
+  ...
+# Subtest: distinct indices of one tx are not duplicates
+ok 23 - distinct indices of one tx are not duplicates
+  ---
+  duration_ms: 0.376833
+  type: 'test'
+  ...
+# Subtest: claim-gift.mjs sweeps every coin in one transaction, leaves dust, and refuses a fee that leaves too little
+ok 24 - claim-gift.mjs sweeps every coin in one transaction, leaves dust, and refuses a fee that leaves too little
+  ---
+  duration_ms: 556.024416
+  type: 'test'
+  ...
+# Subtest: claim-gift.mjs reads a letter locked with a password (只给收信人), and only with it
+ok 25 - claim-gift.mjs reads a letter locked with a password (只给收信人), and only with it
+  ---
+  duration_ms: 730.529333
+  type: 'test'
+  ...
+# Subtest: an explorer's fee estimate is clamped: at least 1, never more than MAX_FEE_RATE sats/vB
+ok 26 - an explorer's fee estimate is clamped: at least 1, never more than MAX_FEE_RATE sats/vB
+  ---
+  duration_ms: 0.687041
+  type: 'test'
+  ...
+# Subtest: the internal key is BIP-341's NUMS point
+ok 27 - the internal key is BIP-341's NUMS point
+  ---
+  duration_ms: 0.258792
+  type: 'test'
+  ...
+# Subtest: leaf scripts: CLTV at H for the recipient, at H + 52560 for the refund
+ok 28 - leaf scripts: CLTV at H for the recipient, at H + 52560 for the refund
+  ---
+  duration_ms: 0.9685
+  type: 'test'
+  ...
+# Subtest: same keys and H give the same address, the one api/gift.py builds
+ok 29 - same keys and H give the same address, the one api/gift.py builds
+  ---
+  duration_ms: 7.643
+  type: 'test'
+  ...
+# Subtest: with the refund off there is one leaf
+ok 30 - with the refund off there is one leaf
+  ---
+  duration_ms: 2.756666
+  type: 'test'
+  ...
+# Subtest: amounts: tiers and custom from 50,000
+ok 31 - amounts: tiers and custom from 50,000
+  ---
+  duration_ms: 0.087959
+  type: 'test'
+  ...
+# Subtest: keys: x-only, compressed, rejected
+ok 32 - keys: x-only, compressed, rejected
+  ---
+  duration_ms: 1.103584
+  type: 'test'
+  ...
+# Subtest: one script on mainnet and on a test network: the sign-in address pays an unsigned letter's commit
+ok 33 - one script on mainnet and on a test network: the sign-in address pays an unsigned letter's commit
+  ---
+  duration_ms: 8.618125
+  type: 'test'
+  ...
+# Subtest: the backup key splits in two, and only both open it
+ok 34 - the backup key splits in two, and only both open it
+  ---
+  duration_ms: 0.465584
+  type: 'test'
+  ...
+# Subtest: the gift line matches api/gift.py
+ok 35 - the gift line matches api/gift.py
+  ---
+  duration_ms: 0.368709
+  type: 'test'
+  ...
+# Subtest: an inscribed letter's line matches api/gift.py
+ok 36 - an inscribed letter's line matches api/gift.py
+  ---
+  duration_ms: 0.1145
+  type: 'test'
+  ...
+# Subtest: the reveal's vsize is worked out byte for byte, before anything is built
+ok 37 - the reveal's vsize is worked out byte for byte, before anything is built
+  ---
+  duration_ms: 418.265041
+  type: 'test'
+  ...
+# Subtest: the commit's vsize, with and without the service fee's output, byte for byte once signed
+ok 38 - the commit's vsize, with and without the service fee's output, byte for byte once signed
+  ---
+  duration_ms: 19.975583
+  type: 'test'
+  ...
+# Subtest: before signing, the commit is checked against the plan: another fee, address or output refuses it (F1)
+ok 39 - before signing, the commit is checked against the plan: another fee, address or output refuses it (F1)
+  ---
+  duration_ms: 7.057333
+  type: 'test'
+  ...
+# Subtest: the commit's change: under its script's dust line it goes to the fee (P2SH's is 540, not 330)
+ok 40 - the commit's change: under its script's dust line it goes to the fee (P2SH's is 540, not 330)
+  ---
+  duration_ms: 2.674583
+  type: 'test'
+  ...
+# Subtest: paying: small coins (likely inscriptions or runes) are left alone, on every network
+ok 41 - paying: small coins (likely inscriptions or runes) are left alone, on every network
+  ---
+  duration_ms: 0.117958
+  type: 'test'
+  ...
+# Subtest: a broadcast whose answer was lost: sent again, the network having it already is a success
+ok 42 - a broadcast whose answer was lost: sent again, the network having it already is a success
+  ---
+  duration_ms: 0.636958
+  type: 'test'
+  ...
+# Subtest: a reveal signed again has its txid but not its bytes: the one kept as signed is what goes out again
+ok 43 - a reveal signed again has its txid but not its bytes: the one kept as signed is what goes out again
+  ---
+  duration_ms: 9.293166
+  type: 'test'
+  ...
+# Subtest: CBOR: what the metadata needs, round trip, and the bytes api/gift.py writes
+ok 44 - CBOR: what the metadata needs, round trip, and the bytes api/gift.py writes
+  ---
+  duration_ms: 1.211042
+  type: 'test'
+  ...
+# Subtest: the delegate id as ord serializes it: txid reversed, index little-endian with trailing zeros dropped
+ok 45 - the delegate id as ord serializes it: txid reversed, index little-endian with trailing zeros dropped
+  ---
+  duration_ms: 0.291125
+  type: 'test'
+  ...
+# Subtest: the fallback envelope: under a kilobyte, the block and nothing else, the bytes api/gift.py writes
+ok 46 - the fallback envelope: under a kilobyte, the block and nothing else, the bytes api/gift.py writes
+  ---
+  duration_ms: 0.347625
+  type: 'test'
+  ...
+# Subtest: manent's name is written, unimap's still read, and nothing else
+ok 47 - manent's name is written, unimap's still read, and nothing else
+  ---
+  duration_ms: 0.678417
+  type: 'test'
+  ...
+# Subtest: the inscription: the letter in the metadata, an envelope shown, the reveal paying the gift as output 0
+ok 48 - the inscription: the letter in the metadata, an envelope shown, the reveal paying the gift as output 0
+  ---
+  duration_ms: 12.328875
+  type: 'test'
+  ...
+# Subtest: metadata over 520 bytes goes in 520-byte pushes, each after its own tag 5
+ok 49 - metadata over 520 bytes goes in 520-byte pushes, each after its own tag 5
+  ---
+  duration_ms: 0.184
+  type: 'test'
+  ...
+# Subtest: letters inscribed before metadata still read: the body as the content
+ok 50 - letters inscribed before metadata still read: the body as the content
+  ---
+  duration_ms: 0.734666
+  type: 'test'
+  ...
+# Subtest: what the server checks of a reveal's inscription (as api/gift.py check_inscription)
+ok 51 - what the server checks of a reveal's inscription (as api/gift.py check_inscription)
+  ---
+  duration_ms: 0.781875
+  type: 'test'
+  ...
+# Subtest: the sweep spends leaf 1 with nLockTime H
+ok 52 - the sweep spends leaf 1 with nLockTime H
+  ---
+  duration_ms: 12.576958
+  type: 'test'
+  ...
+# Subtest: the sweep takes every coin at the address in one transaction, leaving dust it can't spend for less than it holds
+ok 53 - the sweep takes every coin at the address in one transaction, leaving dust it can't spend for less than it holds
+  ---
+  duration_ms: 18.848875
+  type: 'test'
+  ...
+# Subtest: the 时间锁 packs and unpacks, and rebuilds the address
+ok 54 - the 时间锁 packs and unpacks, and rebuilds the address
+  ---
+  duration_ms: 3.808833
+  type: 'test'
+  ...
+# Subtest: 只给收信人: the 礼物钥匙 locked under the password, opened only with it; old plain cards still open
+ok 55 - 只给收信人: the 礼物钥匙 locked under the password, opened only with it; old plain cards still open
+  ---
+  duration_ms: 602.912417
+  type: 'test'
+  ...
+# Subtest: a gift locked to a wallet's own key: checked against its Taproot address, and the claim the wallet signs
+ok 56 - a gift locked to a wallet's own key: checked against its Taproot address, and the claim the wallet signs
+  ---
+  duration_ms: 49.865375
+  type: 'test'
+  ...
+# Subtest: a card sealed with the older refund span is found under it, and its refund waits that long
+ok 57 - a card sealed with the older refund span is found under it, and its refund waits that long
+  ---
+  duration_ms: 11.295708
+  type: 'test'
+  ...
+# Subtest: fee addresses derive from the branch xpub as the server's (api/xpub.py)
+ok 58 - fee addresses derive from the branch xpub as the server's (api/xpub.py)
+  ---
+  duration_ms: 9.905834
+  type: 'test'
+  ...
+# Subtest: the reveal signals RBF, keeps the commit's bump room as change, and can be signed again higher (audit 2026-11-01 H1)
+ok 59 - the reveal signals RBF, keeps the commit's bump room as change, and can be signed again higher (audit 2026-11-01 H1)
+  ---
+  duration_ms: 45.59375
+  type: 'test'
+  ...
+# Subtest: mainnet never takes the test networks' 10-block refund span (audit 2026-11-07 L3)
+ok 60 - mainnet never takes the test networks' 10-block refund span (audit 2026-11-07 L3)
+  ---
+  duration_ms: 0.253333
+  type: 'test'
+  ...
+# Subtest: the letters already on mainnet still read as they were sealed
+ok 61 - the letters already on mainnet still read as they were sealed
+  ---
+  duration_ms: 0.499375
+  type: 'test'
+  ...
+# Subtest: the quote counts the wallet's coins as the commit takes them (3 small coins at 50 sat/vB)
+ok 62 - the quote counts the wallet's coins as the commit takes them (3 small coins at 50 sat/vB)
+  ---
+  duration_ms: 3.727708
+  type: 'test'
+  ...
+# Subtest: a card goes into the code and back, the sealer's address and the commit left out
+ok 63 - a card goes into the code and back, the sealer's address and the commit left out
+  ---
+  duration_ms: 7.571292
+  type: 'test'
+  ...
+# Subtest: the code reads back as typed off paper or a photo
+ok 64 - the code reads back as typed off paper or a photo
+  ---
+  duration_ms: 2.946083
+  type: 'test'
+  ...
+# Subtest: a row is judged on its own as it is typed
+ok 65 - a row is judged on its own as it is typed
+  ---
+  duration_ms: 0.361708
+  type: 'test'
+  ...
+# Subtest: the first two rows tell how many rows the card has
+ok 66 - the first two rows tell how many rows the card has
+  ---
+  duration_ms: 0.610709
+  type: 'test'
+  ...
+# Subtest: the card's own label copied along with the code is left out
+ok 67 - the card's own label copied along with the code is left out
+  ---
+  duration_ms: 1.153292
+  type: 'test'
+  ...
+# Subtest: mainnet is a gift network only by name; addresses are told apart by prefix
+ok 68 - mainnet is a gift network only by name; addresses are told apart by prefix
+  ---
+  duration_ms: 0.665
+  type: 'test'
+  ...
+# Subtest: the gift address on mainnet: the same output key as on a test network, mainnet's prefix
+ok 69 - the gift address on mainnet: the same output key as on a test network, mainnet's prefix
+  ---
+  duration_ms: 13.619375
+  type: 'test'
+  ...
+# Subtest: a commit on mainnet: a bc1 wallet pays the commit, a bc1 service fee and bc1 change, and checks against the plan
+ok 70 - a commit on mainnet: a bc1 wallet pays the commit, a bc1 service fee and bc1 change, and checks against the plan
+  ---
+  duration_ms: 16.384583
+  type: 'test'
+  ...
+# Subtest: the reveal pays a mainnet gift address, and the sweep a mainnet address
+ok 71 - the reveal pays a mainnet gift address, and the sweep a mainnet address
+  ---
+  duration_ms: 31.055708
+  type: 'test'
+  ...
+# Subtest: a wallet's gift key on mainnet, a letter's postage address, and a new wallet's address
+ok 72 - a wallet's gift key on mainnet, a letter's postage address, and a new wallet's address
+  ---
+  duration_ms: 77.089625
+  type: 'test'
+  ...
+# Subtest: new gifts reject disabled or omitted password protection
+ok 73 - new gifts reject disabled or omitted password protection
+  ---
+  duration_ms: 5.410291
+  type: 'test'
+  ...
+# Subtest: new gifts reject missing, short and simple passwords
+ok 74 - new gifts reject missing, short and simple passwords
+  ---
+  duration_ms: 83.530917
+  type: 'test'
+  ...
+# Subtest: locked flag cannot disguise a letter without password encryption
+ok 75 - locked flag cannot disguise a letter without password encryption
+  ---
+  duration_ms: 1.456167
+  type: 'test'
+  ...
+# Subtest: gift and letter must use the same password
+ok 76 - gift and letter must use the same password
+  ---
+  duration_ms: 231.656292
+  type: 'test'
+  ...
+# Subtest: valid password gift never exports a plaintext claim key
+ok 77 - valid password gift never exports a plaintext claim key
+  ---
+  duration_ms: 769.90875
+  type: 'test'
+  ...
+# Subtest: unpaid legacy gifts blocked; signed and broadcast recovery preserved
+ok 78 - unpaid legacy gifts blocked; signed and broadcast recovery preserved
+  ---
+  duration_ms: 0.300709
+  type: 'test'
+  ...
+# Subtest: new protected drafts may fund, plaintext keys may not
+ok 79 - new protected drafts may fund, plaintext keys may not
+  ---
+  duration_ms: 259.35625
+  type: 'test'
+  ...
+# Subtest: repair archives before retirement and only then detaches
+ok 80 - repair archives before retirement and only then detaches
+  ---
+  duration_ms: 1.004209
+  type: 'test'
+  ...
+# Subtest: signed, broadcast, completed and ambiguous transactions cannot be rebuilt
+ok 81 - signed, broadcast, completed and ambiguous transactions cannot be rebuilt
+  ---
+  duration_ms: 0.414625
+  type: 'test'
+  ...
+# Subtest: storage and network errors never detach original
+ok 82 - storage and network errors never detach original
+  ---
+  duration_ms: 0.245125
+  type: 'test'
+  ...
+# Subtest: an inscribed letter: the round at the open time, the key in two halves, postage to an address or back
+ok 83 - an inscribed letter: the round at the open time, the key in two halves, postage to an address or back
+  ---
+  duration_ms: 442.428541
+  type: 'test'
+  ...
+# Subtest: 只给收信人: the inscription carries the locked letter, the draft says so, and the cost counts every byte
+ok 84 - 只给收信人: the inscription carries the locked letter, the draft says so, and the cost counts every byte
+  ---
+  duration_ms: 145.834584
+  type: 'test'
+  ...
+# Subtest: a gift with 只给收信人: its 礼物钥匙 goes in the 时间锁 locked under the password; with the recipient's key, none at all
+ok 85 - a gift with 只给收信人: its 礼物钥匙 goes in the 时间锁 locked under the password; with the recipient's key, none at all
+  ---
+  duration_ms: 771.532667
+  type: 'test'
+  ...
+# Subtest: from the wallet's key: the same letter gives the same R, reveal key and 礼物钥匙 again, another letter others
+ok 86 - from the wallet's key: the same letter gives the same R, reveal key and 礼物钥匙 again, another letter others
+  ---
+  duration_ms: 574.51725
+  type: 'test'
+  ...
+# Subtest: a lost gift card made again from the wallet: the same card, but not a password's or a random key's
+ok 87 - a lost gift card made again from the wallet: the same card, but not a password's or a random key's
+  ---
+  duration_ms: 991.650416
+  type: 'test'
+  ...
+# Subtest: a draft saved before faces is still built as it was: its commit paid that envelope
+ok 88 - a draft saved before faces is still built as it was: its commit paid that envelope
+  ---
+  duration_ms: 2.11175
+  type: 'test'
+  ...
+# Subtest: postage goes to a test network's P2WPKH or P2TR address, else back
+ok 89 - postage goes to a test network's P2WPKH or P2TR address, else back
+  ---
+  duration_ms: 0.212041
+  type: 'test'
+  ...
+# Subtest: what inscribing costs: vbytes × fee rate, and the photo's share
+ok 90 - what inscribing costs: vbytes × fee rate, and the photo's share
+  ---
+  duration_ms: 0.363084
+  type: 'test'
+  ...
+# Subtest: the fee rate: the explorer's estimate floored at its lowest mined rate; no estimate, no rate
+ok 91 - the fee rate: the explorer's estimate floored at its lowest mined rate; no estimate, no rate
+  ---
+  duration_ms: 0.597625
+  type: 'test'
+  ...
+# Subtest: the explorer: only https on mempool.space (the network's own API) or Satsworld's host; else the default
+ok 92 - the explorer: only https on mempool.space (the network's own API) or Satsworld's host; else the default
+  ---
+  duration_ms: 0.606916
+  type: 'test'
+  ...
+# Subtest: the tip: the explorer's must agree with the rules' within a few blocks, or nothing is sealed
+ok 93 - the tip: the explorer's must agree with the rules' within a few blocks, or nothing is sealed
+  ---
+  duration_ms: 159.034041
+  type: 'test'
+  ...
+# Subtest: the refund key: the untweaked key of the sender's own Taproot address, else nothing is sealed
+ok 94 - the refund key: the untweaked key of the sender's own Taproot address, else nothing is sealed
+  ---
+  duration_ms: 1169.379541
+  type: 'test'
+  ...
+# Subtest: a confirmed draft forgets the reveal key and a plain 礼物钥匙; the backup file carries them before
+ok 95 - a confirmed draft forgets the reveal key and a plain 礼物钥匙; the backup file carries them before
+  ---
+  duration_ms: 288.433416
+  type: 'test'
+  ...
+# Subtest: onCommit drops everything derived from the replaced commit in one step (R2-2)
+ok 96 - onCommit drops everything derived from the replaced commit in one step (R2-2)
+  ---
+  duration_ms: 0.258375
+  type: 'test'
+  ...
+# Subtest: the fee shown is the most a reveal pays: its change back to the sender is counted (A1, 2026-11-09)
+ok 97 - the fee shown is the most a reveal pays: its change back to the sender is counted (A1, 2026-11-09)
+  ---
+  duration_ms: 168.366166
+  type: 'test'
+  ...
+# Subtest: a gift card names the envelope's day, not the earlier block estimate (E10)
+ok 98 - a gift card names the envelope's day, not the earlier block estimate (E10)
+  ---
+  duration_ms: 1.214667
+  type: 'test'
+  ...
+1..98
+# tests 98
+# suites 0
+# pass 98
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5057.661458

@@ -1,0 +1,19 @@
+# Local builds, dependencies and generated test runtime
+node_modules/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+runtime/
+output/
+*.log.local
+# Credentials and local environment
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.mobileprovision

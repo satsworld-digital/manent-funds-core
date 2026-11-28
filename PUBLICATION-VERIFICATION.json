@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-28",
+  "source_headers_verified": 36,
+  "behavioral_source_unchanged": true,
+  "metadata_exception": "Removed private commercial repo URL from local-only podspec",
+  "third_party_licenses_and_prior_evidence_byte_identical": true,
+  "official_license_byte_identical_to_approved_overlay": true,
+  "dependency_lock_unchanged_except_project_license": true,
+  "readme_local_links_valid": true,
+  "sensitive_scan_findings": [],
+  "files_scanned": 113,
+  "tests": "No runtime tests repeated: license headers/docs/package metadata only. Historical r6 test evidence preserved.",
+  "publication": "Not published; no GitHub push, production, device or funds operations"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "sats-pbkdf2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PBKDF2-HMAC-SHA256 from the system (CommonCrypto on iOS, javax.crypto on Android) for the letter's password key",
+  "license": "MPL-2.0",
+  "author": "Satsworld Digital Limited",
+  "homepage": "https://satsworld.io",
+  "main": "index.ts"
+}

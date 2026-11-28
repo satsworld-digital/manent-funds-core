@@ -1,0 +1,372 @@
+[
+  {
+    "name": "@babel/code-frame",
+    "version": "7.29.7",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@babel__code-frame--LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/generator",
+    "version": "7.29.15",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@babel__generator--LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-globals",
+    "version": "7.29.7",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@babel__helper-globals--LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-string-parser",
+    "version": "7.29.15",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@babel__helper-string-parser--LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-validator-identifier",
+    "version": "7.29.7",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@babel__helper-validator-identifier--LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/parser",
+    "version": "7.29.15",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@babel__parser--LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/template",
+    "version": "7.29.7",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@babel__template--LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/traverse",
+    "version": "7.29.15",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@babel__traverse--LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/types",
+    "version": "7.29.15",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@babel__types--LICENSE"
+    ]
+  },
+  {
+    "name": "@jridgewell/gen-mapping",
+    "version": "0.3.13",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@jridgewell__gen-mapping--LICENSE"
+    ]
+  },
+  {
+    "name": "@jridgewell/resolve-uri",
+    "version": "3.1.3",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@jridgewell__resolve-uri--LICENSE"
+    ]
+  },
+  {
+    "name": "@jridgewell/sourcemap-codec",
+    "version": "1.6.0",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@jridgewell__sourcemap-codec--LICENSE"
+    ]
+  },
+  {
+    "name": "@jridgewell/trace-mapping",
+    "version": "0.3.31",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@jridgewell__trace-mapping--LICENSE"
+    ]
+  },
+  {
+    "name": "@noble/ciphers",
+    "version": "2.4.0",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@noble__ciphers--LICENSE"
+    ]
+  },
+  {
+    "name": "@noble/curves",
+    "version": "2.4.0",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@noble__curves--LICENSE"
+    ]
+  },
+  {
+    "name": "@noble/hashes",
+    "version": "2.4.0",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@noble__hashes--LICENSE"
+    ]
+  },
+  {
+    "name": "@scure/base",
+    "version": "2.4.0",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@scure__base--LICENSE"
+    ]
+  },
+  {
+    "name": "@scure/bip32",
+    "version": "2.4.0",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@scure__bip32--LICENSE"
+    ]
+  },
+  {
+    "name": "@scure/bip39",
+    "version": "2.2.0",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@scure__bip39--LICENSE"
+    ]
+  },
+  {
+    "name": "@noble/hashes",
+    "version": "2.2.0",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@noble__hashes--LICENSE"
+    ]
+  },
+  {
+    "name": "@scure/base",
+    "version": "2.2.0",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@scure__base--LICENSE"
+    ]
+  },
+  {
+    "name": "@scure/btc-signer",
+    "version": "2.4.1",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@scure__btc-signer--LICENSE"
+    ]
+  },
+  {
+    "name": "@stablelib/aead",
+    "version": "1.0.1",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@stablelib__aead--LICENSE"
+    ]
+  },
+  {
+    "name": "@stablelib/binary",
+    "version": "1.0.1",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@stablelib__binary--LICENSE"
+    ]
+  },
+  {
+    "name": "@stablelib/chacha",
+    "version": "1.0.1",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@stablelib__chacha--LICENSE"
+    ]
+  },
+  {
+    "name": "@stablelib/chacha20poly1305",
+    "version": "1.0.1",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@stablelib__chacha20poly1305--LICENSE"
+    ]
+  },
+  {
+    "name": "@stablelib/constant-time",
+    "version": "1.0.1",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@stablelib__constant-time--LICENSE"
+    ]
+  },
+  {
+    "name": "@stablelib/int",
+    "version": "1.0.1",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@stablelib__int--LICENSE"
+    ]
+  },
+  {
+    "name": "@stablelib/poly1305",
+    "version": "1.0.1",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@stablelib__poly1305--LICENSE"
+    ]
+  },
+  {
+    "name": "@stablelib/wipe",
+    "version": "1.0.1",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@stablelib__wipe--LICENSE"
+    ]
+  },
+  {
+    "name": "base64-js",
+    "version": "1.5.1",
+    "license": "MIT",
+    "license_files": [
+      "licenses/base64-js--LICENSE"
+    ]
+  },
+  {
+    "name": "buffer",
+    "version": "6.0.3",
+    "license": "MIT",
+    "license_files": [
+      "licenses/buffer--LICENSE"
+    ]
+  },
+  {
+    "name": "debug",
+    "version": "4.4.3",
+    "license": "MIT",
+    "license_files": [
+      "licenses/debug--LICENSE"
+    ]
+  },
+  {
+    "name": "drand-client",
+    "version": "1.2.5",
+    "license": "(Apache-2.0 OR MIT)",
+    "license_files": [
+      "licenses/drand-client--LICENSE-APACHE",
+      "licenses/drand-client--LICENSE-MIT"
+    ]
+  },
+  {
+    "name": "@noble/curves",
+    "version": "1.9.7",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@noble__curves--LICENSE"
+    ]
+  },
+  {
+    "name": "@noble/hashes",
+    "version": "1.8.0",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@noble__hashes--LICENSE"
+    ]
+  },
+  {
+    "name": "ieee754",
+    "version": "1.2.1",
+    "license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/ieee754--LICENSE"
+    ]
+  },
+  {
+    "name": "js-tokens",
+    "version": "4.0.0",
+    "license": "MIT",
+    "license_files": [
+      "licenses/js-tokens--LICENSE"
+    ]
+  },
+  {
+    "name": "jsesc",
+    "version": "3.1.0",
+    "license": "MIT",
+    "license_files": [
+      "licenses/jsesc--LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "name": "micro-packed",
+    "version": "0.11.1",
+    "license": "MIT",
+    "license_files": [
+      "licenses/micro-packed--LICENSE"
+    ]
+  },
+  {
+    "name": "ms",
+    "version": "2.1.3",
+    "license": "MIT",
+    "license_files": [
+      "licenses/ms--license.md"
+    ]
+  },
+  {
+    "name": "picocolors",
+    "version": "1.1.1",
+    "license": "ISC",
+    "license_files": [
+      "licenses/picocolors--LICENSE"
+    ]
+  },
+  {
+    "name": "react",
+    "version": "19.2.8",
+    "license": "MIT",
+    "license_files": [
+      "licenses/react--LICENSE"
+    ]
+  },
+  {
+    "name": "tlock-js",
+    "version": "0.9.0",
+    "license": "(Apache-2.0 OR MIT)",
+    "license_files": [
+      "licenses/tlock-js--LICENSE-APACHE",
+      "licenses/tlock-js--LICENSE-MIT"
+    ]
+  },
+  {
+    "name": "@noble/curves",
+    "version": "1.9.7",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@noble__curves--LICENSE"
+    ]
+  },
+  {
+    "name": "@noble/hashes",
+    "version": "1.8.0",
+    "license": "MIT",
+    "license_files": [
+      "licenses/@noble__hashes--LICENSE"
+    ]
+  }
+]

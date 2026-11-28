@@ -1,0 +1,130 @@
+[
+  {
+    "hash": "sha256",
+    "password": "",
+    "salt": "",
+    "iterations": 1,
+    "length": 32,
+    "expected": "984LZT0tcqQQjPWr6RL/3Xd2Ftu7J6cOggTzri0Pb60="
+  },
+  {
+    "hash": "sha256",
+    "password": "",
+    "salt": "c2FsdA==",
+    "iterations": 2,
+    "length": 64,
+    "expected": "YjhEZiZNqtxBRAGMa9hkZIJys02omA0xUh/8zpKuADu/NMwZ7AXiQIr9jF/N07pTsQvf8n05VmcPSeK31Ld1Ww=="
+  },
+  {
+    "hash": "sha256",
+    "password": "cGFzc3dvcmQ=",
+    "salt": "",
+    "iterations": 2,
+    "length": 33,
+    "expected": "i8L5FnqBzc+tEjXNkEfxE2Jxwfl4/PyzXiLb6vpGNPb9"
+  },
+  {
+    "hash": "sha256",
+    "password": "AA==",
+    "salt": "c2FsdA==",
+    "iterations": 2,
+    "length": 64,
+    "expected": "YjhEZiZNqtxBRAGMa9hkZIJys02omA0xUh/8zpKuADu/NMwZ7AXiQIr9jF/N07pTsQvf8n05VmcPSeK31Ld1Ww=="
+  },
+  {
+    "hash": "sha256",
+    "password": "cGFzcwB3b3Jk",
+    "salt": "c2EAbHQ=",
+    "iterations": 3,
+    "length": 64,
+    "expected": "+a4aMhP0GXOLVJVLpgzWUc7fBActXOSqOJB5VWpQ4P+NGpeGc7wAKaZWBBQCnr9MevG4IHEQLura/1y7Brv5Jw=="
+  },
+  {
+    "hash": "sha256",
+    "password": "5ZCI5oiQ5Y+j5Luk",
+    "salt": "c2FsdA==",
+    "iterations": 2048,
+    "length": 64,
+    "expected": "9UmqKeDW6dPs+BX83x6I3sNTRaKHBqNLptuhIogpnCFhhX4R7MzjXCVGKOoanQYri5oPT/+xo8W10m3r6ITRYg=="
+  },
+  {
+    "hash": "sha256",
+    "password": "dGVzdC1vbmx5",
+    "salt": "bW5lbW9uaWM=",
+    "iterations": 2048,
+    "length": 64,
+    "expected": "0nl9PK28Rs3pshxXEiX0mT4HOS2ZseSUw4ZjcDY07IfwMmIit47OfCozFagnu6iWG5GKbl2aOFe15nukMEw85Q=="
+  },
+  {
+    "hash": "sha256",
+    "password": "dGVzdC1vbmx5",
+    "salt": "c2FsdA==",
+    "iterations": 600000,
+    "length": 32,
+    "expected": "RkgoBGCYUCcXBRjO0UdBF/ZmV9aw1E+4WvKfst/by0M="
+  },
+  {
+    "hash": "sha512",
+    "password": "",
+    "salt": "",
+    "iterations": 1,
+    "length": 32,
+    "expected": "bS7Lu/subc1wVvr5r2qgbq5ZQ5HbmDJ5pr8n4OsihhQ="
+  },
+  {
+    "hash": "sha512",
+    "password": "",
+    "salt": "c2FsdA==",
+    "iterations": 2,
+    "length": 64,
+    "expected": "zF6suwV/KlmC/OZ79w95/M9K3yhfXLrhpaHF3wEqYwpc0DXaiIA/Kot619MRgCXp2EgoC3M8OcV6dtP6iV8kTA=="
+  },
+  {
+    "hash": "sha512",
+    "password": "cGFzc3dvcmQ=",
+    "salt": "",
+    "iterations": 2,
+    "length": 33,
+    "expected": "UrBeO1GJPRhIiAjs4qa4vU780A5I25grA+UiTYcqpSMf"
+  },
+  {
+    "hash": "sha512",
+    "password": "AA==",
+    "salt": "c2FsdA==",
+    "iterations": 2,
+    "length": 64,
+    "expected": "zF6suwV/KlmC/OZ79w95/M9K3yhfXLrhpaHF3wEqYwpc0DXaiIA/Kot619MRgCXp2EgoC3M8OcV6dtP6iV8kTA=="
+  },
+  {
+    "hash": "sha512",
+    "password": "cGFzcwB3b3Jk",
+    "salt": "c2EAbHQ=",
+    "iterations": 3,
+    "length": 64,
+    "expected": "yLJU1tMqQtWrrdMdsPSrCG5MIVzq4nSOq6uxnUCKRndtn2hVAuAorxddB1jHeVcokro5ZlJ+CuVrvreB6BHKTA=="
+  },
+  {
+    "hash": "sha512",
+    "password": "5ZCI5oiQ5Y+j5Luk",
+    "salt": "c2FsdA==",
+    "iterations": 2048,
+    "length": 64,
+    "expected": "dhQW6k7Ch0+sxKKYe1ws3mq+Ka1meqyDlaY6++actIx7rEi/gKRCBMYF9E3/IhZVQ7t7yaadsd7KvPvT5XZtnw=="
+  },
+  {
+    "hash": "sha512",
+    "password": "dGVzdC1vbmx5",
+    "salt": "bW5lbW9uaWM=",
+    "iterations": 2048,
+    "length": 64,
+    "expected": "d5VJzWyhQkoe0PruzTa7A/ktwYDvF+RsIeBwvOlWssnQptJiGfjuIgIcuyaLwfNKkNmj5JlAeeZAVdN2DJLLWw=="
+  },
+  {
+    "hash": "sha512",
+    "password": "dGVzdC1vbmx5",
+    "salt": "c2FsdA==",
+    "iterations": 600000,
+    "length": 32,
+    "expected": "Isujuxv2vm3U8UnwzWHOaaVi9ETHinD55eSC7mlW0pg="
+  }
+]

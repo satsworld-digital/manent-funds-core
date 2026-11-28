@@ -1,0 +1,7 @@
+ 
+ Exception in thread "main" java.lang.IllegalArgumentException: Empty key
+	at java.base/javax.crypto.spec.SecretKeySpec.<init>(SecretKeySpec.java:111)
+	at ProbeKt.derive(Probe.kt:10)
+	at ProbeKt.main(Probe.kt:32)
+	at ProbeKt.main(Probe.kt)
+
