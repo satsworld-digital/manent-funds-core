@@ -694,5 +694,13 @@
     "changes": "Community README, copyright provenance statement and dependency license verification; no executable changes",
     "publication": "Private; public release not authorized",
     "historical_hashes": "Earlier entries preserve earlier candidate hashes; FILE-SHA256.json is authoritative for this package"
+  },
+  "authorization_revision": {
+    "date": "2026-11-29",
+    "author": "胡立明",
+    "authorized_publisher": "Satsworld Digital Limited",
+    "scope": "Publication license, no copyright assignment",
+    "changes": "Copyright notices, community documentation and checksum metadata only",
+    "base_commit": "fe23e0bd907a28e2fd69c6e4719f02cec24333d1"
   }
 }

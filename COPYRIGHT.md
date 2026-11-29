@@ -1,11 +1,11 @@
 # Copyright and license scope
 
-Copyright (c) 2026 Satsworld Digital Limited.
+Copyright (c) 2026 胡立明.
 
-Project-owned source files in the Manent Funds Core publication are subject to the Mozilla Public License, v. 2.0, provided in LICENSE. Source-file notices should use the MPL Exhibit A notice and SPDX identifier `MPL-2.0`.
+Satsworld Digital Limited publishes and maintains this minimal funds core with the author's permission to distribute it under MPL-2.0, confirmed on 2026-11-29. This is a publication license, not a transfer of copyright ownership to the company.
 
-This notice covers only the project-owned materials actually distributed in this publication. It does not apply the MPL to the complete proprietary Manent/Satsworld products or any source that is not distributed here. Dependencies and third-party materials remain under their existing licenses; preserve THIRD-PARTY-NOTICES.json, licenses/, and any upstream notices.
+The author states that the project-owned code was developed personally with AI assistance, without employee or contractor contributions. This records the author's statement; it is not an independent legal ownership opinion or a guarantee of exclusive rights in all AI-assisted output.
 
-The MPL does not grant trademark rights beyond its notice requirements. No additional restriction on the rights granted by the MPL is intended by this scope statement.
+Project-owned materials distributed in this package are licensed under the Mozilla Public License 2.0 in LICENSE. The complete proprietary Manent/Satsworld products and undistributed code are not licensed by this package. Third-party dependencies retain their own copyrights and licenses; preserve THIRD-PARTY-NOTICES.json, licenses/ and upstream notices.
 
-The owner has approved MPL-2.0 and the copyright entity shown above, and states that the project-owned code was developed personally with AI assistance, without employee or contractor contributions. This notice is not an independent legal ownership opinion or a copyright assignment instrument. Third-party materials remain separately attributed.
+No trademark rights are granted beyond the license notice requirements. No additional restriction on MPL rights is intended. The internal authorization record is not part of this repository.

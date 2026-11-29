@@ -1,6 +1,6 @@
 {
   "project_license": "MPL-2.0",
-  "copyright": "Copyright (c) 2026 Satsworld Digital Limited",
+  "copyright": "Copyright (c) 2026 胡立明",
   "source_files_with_notice": [
     "experiments/loopback-only.mjs",
     "experiments/regtest.mjs",
@@ -61,5 +61,6 @@
     "Recovery tool v3",
     "Production configuration and data",
     "Wallets and signing credentials"
-  ]
+  ],
+  "publisher": "Satsworld Digital Limited, authorized by 胡立明 on 2026-11-29; no copyright ownership transfer"
 }

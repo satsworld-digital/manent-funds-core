@@ -75,8 +75,10 @@ Bitcoin Core须为已核验的28.1版本。实验新建临时regtest、关闭外
 
 ## 许可
 
-本包内项目自有代码按MPL-2.0准备发布，详见LICENSE与COPYRIGHT.md；未公开商业工程和品牌商标不因此授予使用权，第三方许可继续适用。
+本包内项目自有代码按MPL-2.0授权，详见LICENSE与COPYRIGHT.md；未公开商业工程和品牌商标不因此授予使用权，第三方许可继续适用。
 
 `package.json`可保留`private: true`防止误发npm，它不影响公开仓库中的MPL授权。
 
 English recovery guide: [RECOVERY.en.md](docs/RECOVERY.en.md)
+
+版权所有 © 2026 胡立明。Satsworld Digital Limited 经授权发布与维护；本次为发布许可，不是版权转让。详见 [版权与范围](COPYRIGHT.md)。

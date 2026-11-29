@@ -89,3 +89,5 @@ Report security concerns privately to **support@satsworld.io** with affected ver
 Project-owned code within this package is licensed under the **Mozilla Public License 2.0**. See [LICENSE](LICENSE) and [COPYRIGHT.md](COPYRIGHT.md). This does not grant rights to the unpublished commercial application or to Manent/Satsworld trademarks. Third-party notices and license texts remain applicable.
 
 `private: true` may remain in `package.json` to prevent accidental npm publication; it does not make a publicly distributed MPL repository proprietary.
+
+Copyright © 2026 胡立明. Published and maintained by Satsworld Digital Limited with permission; see [copyright and scope](COPYRIGHT.md).

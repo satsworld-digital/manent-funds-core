@@ -1,7 +1,9 @@
 # License status
 
-MPL-2.0 has been approved by the owner for the project-owned source in this r6 publication candidate. Copyright (c) 2026 Satsworld Digital Limited. The complete, unmodified license is in LICENSE; scope and third-party exceptions are in COPYRIGHT.md and LICENSE-SCOPE.json.
+Version 0.1.0-rc.1 is licensed under MPL-2.0 for the project-owned materials within this package. Copyright (c) 2026 胡立明. Satsworld Digital Limited is the authorized publisher and maintainer, not the transferee of the author's copyright.
 
-Version 0.1.0-rc.1 is prepared for review in the private satsworld-digital/manent-funds-core repository. Public release remains pending owner approval. `private: true` is intentionally retained to prevent accidental npm publication; it is not a restriction on MPL rights. Project package metadata uses `MPL-2.0`; dependencies retain their own licenses and notices.
+The author confirmed publication permission on 2026-11-29. Public availability is governed by the repository visibility and release status; permission alone is not a claim that publication has already occurred.
 
-The full commercial application and the separate v3 recovery demonstration are not bundled here. No mainnet compatibility certification is implied.
+The unmodified MPL is in LICENSE. Scope and third-party exceptions are in COPYRIGHT.md and LICENSE-SCOPE.json. Third-party materials retain their original notices. `private: true` prevents accidental npm publishing and does not restrict MPL rights.
+
+The full commercial application and separate graphical recovery demonstration are excluded. No mainnet compatibility certification is implied.
