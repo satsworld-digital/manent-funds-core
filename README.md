@@ -1,6 +1,6 @@
 # Manent Funds Core
 
-Version: **0.1.0-rc.1** · Reference and verification release.
+Version: **0.1.0-rc.2** · Reference and verification release.
 
 Verifiable Bitcoin gift locking, claims, refunds, and independent recovery.
 
@@ -90,4 +90,4 @@ Project-owned code within this package is licensed under the **Mozilla Public Li
 
 `private: true` may remain in `package.json` to prevent accidental npm publication; it does not make a publicly distributed MPL repository proprietary.
 
-Copyright © 2026 胡立明. Published and maintained by Satsworld Digital Limited with permission; see [copyright and scope](COPYRIGHT.md).
+Copyright © 2026 KevinHu. Published and maintained by Satsworld Digital Limited with permission; see [copyright and scope](COPYRIGHT.md).

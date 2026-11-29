@@ -4,7 +4,7 @@
 
 ## Scope and status
 
-Version 0.1.0-rc.1 contains `web/scripts/claim-gift.mjs`, a technical recovery CLI for claims, refunds and letter reading without running Satsworld or opening its website. It is not a production-ready graphical recovery app. The separate v3 graphical demonstration is not included; real wallet-extension and hardware-wallet compatibility has not completed production acceptance.
+Version 0.1.0-rc.2 contains `web/scripts/claim-gift.mjs`, a technical recovery CLI for claims, refunds and letter reading without running Satsworld or opening its website. It is not a production-ready graphical recovery app. The separate v3 graphical demonstration is not included; real wallet-extension and hardware-wallet compatibility has not completed production acceptance.
 
 Historical local-chain evidence is in `evidence/previous-r5/regtest-r5-results.json`; r6 regression evidence is in `evidence/tests-r6.log`. Bitcoin data/broadcast access and the relevant drand beacon remain external dependencies. This is not an independent professional audit or proof of parity with store binaries.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Copyright (c) 2026 胡立明.
+// Copyright (c) 2026 KevinHu.
 // SPDX-License-Identifier: MPL-2.0
 //
 // This Source Code Form is subject to the terms of the Mozilla Public

@@ -1,6 +1,6 @@
 # Copyright and license scope
 
-Copyright (c) 2026 胡立明.
+Copyright (c) 2026 KevinHu.
 
 Satsworld Digital Limited publishes and maintains this minimal funds core with the author's permission to distribute it under MPL-2.0, confirmed on 2026-11-29. This is a publication license, not a transfer of copyright ownership to the company.
 

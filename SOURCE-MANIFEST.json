@@ -668,18 +668,6 @@
       "r6_sha256": "51476339074c03856d6174a51589d865c7f3c8ed32782748f3ff8f7c668b4888",
       "candidate_sha256": "e0f20da7302bb4584ffbb08f6faab78c4656e0209454865e3f7ce88ba55da998",
       "changed": true
-    },
-    {
-      "path": "发布合入核验.txt",
-      "r6_sha256": null,
-      "candidate_sha256": "ebc46f77b7de2df1ab04e939cdfe203a97ea1b3ef8ca4336cde5b0007301e20a",
-      "changed": true
-    },
-    {
-      "path": "验收结果.txt",
-      "r6_sha256": "e156c9552f831e9fe286113144b574bac7180caaac3bc8374225b2f67b6c6bb3",
-      "candidate_sha256": "979db86e15d8bdfda2075ab073c79a795caf47d0bf85e203954c2481f35b2900",
-      "changed": true
     }
   ],
   "publication_revision": {
@@ -697,10 +685,20 @@
   },
   "authorization_revision": {
     "date": "2026-11-29",
-    "author": "胡立明",
+    "author": "KevinHu",
     "authorized_publisher": "Satsworld Digital Limited",
     "scope": "Publication license, no copyright assignment",
     "changes": "Copyright notices, community documentation and checksum metadata only",
     "base_commit": "fe23e0bd907a28e2fd69c6e4719f02cec24333d1"
+  },
+  "public_attribution_revision": {
+    "version": "0.1.0-rc.2",
+    "date": "2026-11-29",
+    "public_author": "KevinHu",
+    "internal_logs_replaced_by": [
+      "docs/VERIFICATION.md",
+      "docs/VERIFICATION.zh-CN.md"
+    ],
+    "historical_records": "Earlier revision statuses and hashes are historical; FILE-SHA256.json describes current files."
   }
 }

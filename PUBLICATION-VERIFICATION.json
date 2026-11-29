@@ -30,5 +30,15 @@
     "copyright_headers_only": true,
     "historical_test_evidence_preserved": true,
     "new_logic_tests_run": false
+  },
+  "historical_record_note": "Earlier sections record checks at their stated dates; pending/private text below is historical, not current release status.",
+  "current_revision": {
+    "version": "0.1.0-rc.2",
+    "date": "2026-11-29",
+    "repository_visibility": "public",
+    "public_author": "KevinHu",
+    "changes": "Attribution, public verification documentation, version metadata and checksums only",
+    "executable_change": false,
+    "new_logic_tests_run": false
   }
 }
